@@ -251,10 +251,11 @@
                 <div class="w-14 h-14 bg-secondary-container/10 rounded-lg flex items-center justify-center mb-6 text-secondary"><span class="material-symbols-outlined text-3xl" aria-hidden="true">local_parking</span></div>
                 <h3 class="font-headline text-2xl font-bold text-primary mb-3">Visitor Parking</h3>
                 <p class="text-on-surface-variant leading-relaxed mb-6">Residents invite their own guests; guests get a pass on their phone.</p>
-                <ul class="space-y-3 mb-8"><li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary mt-0.5" style="font-size: 20px;" aria-hidden="true">check_circle</span><span class="text-on-surface-variant">Resident sign-in by email, no app</span></li><li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary mt-0.5" style="font-size: 20px;" aria-hidden="true">check_circle</span><span class="text-on-surface-variant">Digital guest pass with plate and reference</span></li><li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary mt-0.5" style="font-size: 20px;" aria-hidden="true">check_circle</span><span class="text-on-surface-variant">Look up any car by plate, car, unit or reference</span></li><li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary mt-0.5" style="font-size: 20px;" aria-hidden="true">check_circle</span><span class="text-on-surface-variant">Your rules: nights per month, one at a time, or none</span></li></ul>
+                <ul class="space-y-3 mb-8"><li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary mt-0.5" style="font-size: 20px;" aria-hidden="true">check_circle</span><span class="text-on-surface-variant">Resident sign-in by email, no app</span></li><li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary mt-0.5" style="font-size: 20px;" aria-hidden="true">check_circle</span><span class="text-on-surface-variant">Digital guest pass with plate and reference</span></li><li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary mt-0.5" style="font-size: 20px;" aria-hidden="true">check_circle</span><span class="text-on-surface-variant">Look up any car by plate, car, unit or reference</span></li><li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary mt-0.5" style="font-size: 20px;" aria-hidden="true">check_circle</span><span class="text-on-surface-variant">Your rules: nights per month, one at a time, or none</span></li><li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary mt-0.5" style="font-size: 20px;" aria-hidden="true">check_circle</span><span class="text-on-surface-variant">Violations with photos, notices and an evidence pack</span></li></ul>
                 <div class="mt-auto pt-6 border-t border-outline/20 flex flex-wrap gap-x-6 gap-y-2">
                     <a href="#parking" class="text-secondary hover:text-on-secondary-container font-medium text-sm">How it works</a>
                     <a href="parking-demo.html" class="text-secondary hover:text-on-secondary-container font-medium text-sm">Try the demo</a>
+                    <a href="enforcement-demo.html" class="text-secondary hover:text-on-secondary-container font-medium text-sm">Enforcement demo</a>
                     <a href="parking-datasheet.pdf" download class="text-secondary hover:text-on-secondary-container font-medium text-sm">Datasheet (PDF)</a>
                 </div>
             </div>
@@ -379,6 +380,9 @@
             <div class="pb-2 shrink-0">
                 <a href="parking-demo.html" class="text-on-surface-variant hover:text-primary font-medium flex items-center gap-2 border-b-2 border-outline-variant/30 pb-1 transition-all cursor-pointer">
                     Walk through the parking demo <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+                </a>
+                <a href="enforcement-demo.html" class="mt-4 text-on-surface-variant hover:text-primary font-medium flex items-center gap-2 border-b-2 border-outline-variant/30 pb-1 transition-all cursor-pointer">
+                    See enforcement: warnings to a tow <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
                 </a>
             </div>
         </div>
@@ -683,7 +687,7 @@
             <span class="font-label text-sm uppercase tracking-[0.2em] text-secondary mb-4 block font-bold">Demos</span>
             <h2 class="font-headline text-3xl md:text-5xl font-bold tracking-tight text-primary">See it working</h2>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8">
             <div class="bg-surface-container-lowest p-10 rounded-xl flex flex-col border border-outline-variant/20">
                 <div class="w-14 h-14 bg-secondary-container/10 rounded-lg flex items-center justify-center mb-6 text-secondary"><span class="material-symbols-outlined text-3xl" aria-hidden="true">inventory_2</span></div>
                 <h3 class="font-headline text-2xl font-bold text-primary mb-3">Package Management walkthrough</h3>
@@ -695,6 +699,12 @@
                 <h3 class="font-headline text-2xl font-bold text-primary mb-3">Visitor Parking walkthrough</h3>
                 <p class="text-on-surface-variant leading-relaxed mb-8">Follow one guest from invite to parking pass to the desk&#39;s car lookup, with real screens.</p>
                 <div class="mt-auto"><a href="parking-demo.html" class="inline-block bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-3 rounded-md font-semibold hover:scale-[1.02] active:scale-95 transition-all duration-200 shadow-lg shadow-primary/10">Open parking walkthrough</a></div>
+            </div>
+            <div class="bg-surface-container-lowest p-10 rounded-xl flex flex-col border border-outline-variant/20">
+                <div class="w-14 h-14 bg-secondary-container/10 rounded-lg flex items-center justify-center mb-6 text-secondary"><span class="material-symbols-outlined text-3xl" aria-hidden="true">gavel</span></div>
+                <h3 class="font-headline text-2xl font-bold text-primary mb-3">Parking enforcement walkthrough</h3>
+                <p class="text-on-surface-variant leading-relaxed mb-8">Follow one car from a first warning to a tow: photos, notices to the unit and an evidence pack, with real screens.</p>
+                <div class="mt-auto"><a href="enforcement-demo.html" class="inline-block bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-3 rounded-md font-semibold hover:scale-[1.02] active:scale-95 transition-all duration-200 shadow-lg shadow-primary/10">Open enforcement walkthrough</a></div>
             </div>
             <div class="bg-surface-container-lowest p-10 rounded-xl flex flex-col border border-outline-variant/20">
                 <div class="w-14 h-14 bg-secondary-container/10 rounded-lg flex items-center justify-center mb-6 text-secondary"><span class="material-symbols-outlined text-3xl" aria-hidden="true">shield_person</span></div>
