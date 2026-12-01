@@ -198,7 +198,7 @@
         <div class="max-w-3xl mb-12">
             <span class="font-label text-sm uppercase tracking-[0.2em] text-secondary mb-4 block font-bold">Security Patrol walkthrough</span>
             <h1 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-primary mb-6">One night&rsquo;s patrol, start to finish</h1>
-            <p class="text-lg text-on-surface-variant leading-relaxed mb-3">Follow Jordan&rsquo;s rounds at Sunset Towers: tap a secure tag, report a propped door, and see what the building gets. These are real screens from the app, shown with a demo building.</p>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-3">Follow Jordan&rsquo;s rounds at Sunset Towers: tap a checkpoint tag, report a propped door, and see what the building gets. These are real screens from the app, shown with a demo building.</p>
             <p class="text-sm text-on-surface-variant">Sunset Towers, its staff and checkpoints are made up for this demo.</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-[minmax(0,340px)_minmax(0,1fr)] gap-7 items-start" role="region" aria-label="Walkthrough">
@@ -216,7 +216,7 @@
                 </div>
             </div>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12" aria-label="At a glance"><div class="bg-surface-container-lowest rounded-xl p-6"><p class="font-headline font-bold text-primary mb-1">Tags that can't be faked</p><p class="text-sm text-on-surface-variant">Cryptographically signed, so a photo or copy won't check in.</p></div><div class="bg-surface-container-lowest rounded-xl p-6"><p class="font-headline font-bold text-primary mb-1">No app to install</p><p class="text-sm text-on-surface-variant">Guards sign in by emailed link on their own phone.</p></div><div class="bg-surface-container-lowest rounded-xl p-6"><p class="font-headline font-bold text-primary mb-1">Issues in minutes, not mornings</p><p class="text-sm text-on-surface-variant">An email the moment something's wrong.</p></div><div class="bg-surface-container-lowest rounded-xl p-6"><p class="font-headline font-bold text-primary mb-1">A record that stands up</p><p class="text-sm text-on-surface-variant">A report with every check, gap and issue.</p></div></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12" aria-label="At a glance"><div class="bg-surface-container-lowest rounded-xl p-6"><p class="font-headline font-bold text-primary mb-1">A tag at every checkpoint</p><p class="text-sm text-on-surface-variant">One tap logs where, when and who.</p></div><div class="bg-surface-container-lowest rounded-xl p-6"><p class="font-headline font-bold text-primary mb-1">No app to install</p><p class="text-sm text-on-surface-variant">Guards sign in by emailed link on their own phone.</p></div><div class="bg-surface-container-lowest rounded-xl p-6"><p class="font-headline font-bold text-primary mb-1">Issues in minutes, not mornings</p><p class="text-sm text-on-surface-variant">An email the moment something's wrong.</p></div><div class="bg-surface-container-lowest rounded-xl p-6"><p class="font-headline font-bold text-primary mb-1">A record that stands up</p><p class="text-sm text-on-surface-variant">A report with every check, gap and issue.</p></div></div>
     </div>
 </section>
 
@@ -281,9 +281,9 @@ document.addEventListener('DOMContentLoaded', function() {
   t.addEventListener('click', function() { m.classList.toggle('nav-open'); });
 });
 const STEPS = [
-  { who: 'Guard', what: 'Tap a checkpoint', title: 'The guard taps a secure tag',
-    body: 'At each checkpoint Jordan holds the phone to the tag. The check opens straight away with the checkpoint and time, and the tag proves Jordan was standing there.',
-    phone: 'images/demo/patrol-tap.jpg', alt: 'Check screen for Lobby front doors, verified by a secure tag, with Add photo, All clear and Report an issue buttons' },
+  { who: 'Guard', what: 'Tap a checkpoint', title: 'The guard taps the checkpoint tag',
+    body: 'At each checkpoint Jordan holds the phone to the tag. The check opens straight away and is logged with the checkpoint, the time and Jordan&rsquo;s name.',
+    phone: 'images/demo/patrol-tap.jpg?v=2', alt: 'Check screen for Lobby front doors, checked at 4:10 AM, with Add photo, All clear and Report an issue buttons' },
   { who: 'Guard', what: 'Something\'s wrong', title: 'Report an issue, with photos',
     body: 'The P2 stairwell door was propped open with a brick. Jordan reports it, adds a note and two photos, and sends it.',
     phone: 'images/demo/patrol-issue.jpg', alt: 'Issue form for the P2 stairwell door with two photos, a note and a Send button' },
@@ -301,8 +301,8 @@ const STEPS = [
     body: 'Download any range as a PDF or CSV: checks per checkpoint, the longest gap between them, missed checkpoints, and every issue with its photos.',
     desk: ['images/demo/patrol-report-web.jpg'], kind: 'doc', alt: 'Patrol report for Sunset Towers: summary, checkpoints with longest gap, the issue with photos, and all checks' },
   { who: 'Manager', what: 'Checkpoints', title: 'Checkpoints, set up for you',
-    body: 'Rezanto provides the secure tags and sets up each checkpoint. Managers see where every one is and when it was last checked.',
-    desk: ['images/demo/patrol-checkpoints-web.jpg'], alt: 'Checkpoints list: six active checkpoints with area, secure tag, last checked and status' },
+    body: 'Rezanto provides the tags and sets up each checkpoint. Managers see where every one is and when it was last checked.',
+    desk: ['images/demo/patrol-checkpoints-web.jpg?v=2'], alt: 'Checkpoints list: six active checkpoints with area, tag, last checked and status' },
 ];
 
 const $ = (id) => document.getElementById(id);
